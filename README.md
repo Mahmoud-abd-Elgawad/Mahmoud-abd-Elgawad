@@ -1,16 +1,67 @@
-## Hi there 👋
+# 👋 Hi, I'm Mahmoud Abd Elgawad
 
-<!--
-**Mahmoud-abd-Elgawad/Mahmoud-abd-Elgawad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Flutter Developer | Mobile App Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science student and Flutter Developer passionate about building modern, responsive, and user-friendly mobile applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas and designs into functional mobile applications using Flutter and Dart.
+
+---
+
+##  About Me
+
+-  Flutter Developer
+-  Dart & Flutter
+-  Firebase
+-  REST APIs
+-  Clean Architecture
+-  BLoC & Provider
+-  Computer Science Student
+-  Open to Freelance Opportunities
+
+---
+
+## Tech Stack
+
+### Mobile Development
+- Flutter
+- Dart
+
+### State Management
+- BLoC / Cubit
+- Provider
+
+### Backend & APIs
+- Firebase
+- REST API
+- JSON
+
+### Tools
+- Git & GitHub
+- Android Studio
+- VS Code
+- Postman
+
+---
+
+## Featured Projects
+
+### News App
+Flutter news application with API integration, categories, search, Arabic/English support, and theme switching.
+
+### Movie App
+Mobile application built with Flutter with modern UI and authentication screens.
+
+### Islami App
+Islamic application containing Quran, Hadith, Tasbih, and Radio features.
+
+---
+
+## Connect With Me
+
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/mahmoud-abd-elgawad-5b2190357)
+- GitHub: [Mahmoud-abd-Elgawad](https://github.com/Mahmoud-abd-Elgawad)
+
+---
+
+⭐ Feel free to explore my repositories and projects!
